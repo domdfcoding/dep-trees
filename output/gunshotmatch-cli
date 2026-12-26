@@ -1,27 +1,21 @@
 gunshotmatch-cli
 ├── click>=8.1.7
-│   └── colorama; platform_system == "Windows"
 ├── consolekit>=1.5.2
 │   ├── click>=7.1.2
-│   │   └── colorama; platform_system == "Windows"
 │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-│   ├── deprecation-alias>=0.1.1
-│   │   ├── deprecation>=2.1.0
-│   │   │   └── packaging
-│   │   └── packaging>=20.4
 │   ├── domdf-python-tools>=3.8.0
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
 │   ├── mistletoe>=0.7.2
 │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
 ├── domdf-python-tools>=3.6.1
-│   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   └── zipp>=3.20
-│   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   ├── natsort>=7.0.1
 │   └── typing-extensions>=3.7.4.1
@@ -29,17 +23,17 @@ gunshotmatch-cli
 │   ├── attrs>=23.1.0
 │   ├── dom-toml[config]>=2.2.0
 │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
 │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   ├── domdf-python-tools>=3.6.1
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -50,17 +44,17 @@ gunshotmatch-cli
 │   │   │   ├── apeye>=0.9.1
 │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   └── idna>=2.5
 │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -78,9 +72,9 @@ gunshotmatch-cli
 │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -92,13 +86,13 @@ gunshotmatch-cli
 │   │   │   ├── numpy>=1.22
 │   │   │   ├── pandas>=2.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── quantities>=0.12.4
-│   │   │   │   └── numpy>=1.24
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── requests>=2.31.0
 │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   ├── charset_normalizer<4,>=2
@@ -107,17 +101,17 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=4.1.1
 │   │   ├── dom-toml[config]>=2.2.0
 │   │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -126,9 +120,9 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── mathematical>=0.5.1
 │   │   │   ├── domdf-python-tools>=2.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -136,18 +130,18 @@ gunshotmatch-cli
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── pandas>=1.0.1
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── numpy>=1.22
 │   │   ├── pandas>=2.0.3
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   ├── pymassspec>=2.3.0
@@ -158,9 +152,9 @@ gunshotmatch-cli
 │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   └── packaging
 │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -169,7 +163,7 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   ├── kiwisolver>=1.3.1
@@ -178,29 +172,29 @@ gunshotmatch-cli
 │   │   │   │   ├── pillow>=9
 │   │   │   │   ├── pyparsing>=3
 │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   ├── numpy>=1.11
 │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   ├── certifi
 │   │   │   │   ├── cftime
-│   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   └── packaging
 │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   └── et-xmlfile
 │   │   │   ├── pandas>=1.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -213,9 +207,9 @@ gunshotmatch-cli
 │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -228,17 +222,17 @@ gunshotmatch-cli
 │   │   │   │   ├── apeye>=0.9.1
 │   │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   │   └── idna>=2.5
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -256,9 +250,9 @@ gunshotmatch-cli
 │   │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -270,13 +264,13 @@ gunshotmatch-cli
 │   │   │   │   ├── numpy>=1.22
 │   │   │   │   ├── pandas>=2.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── quantities>=0.12.4
-│   │   │   │   │   └── numpy>=1.24
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── requests>=2.31.0
 │   │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   │   ├── charset_normalizer<4,>=2
@@ -292,9 +286,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   │   └── urllib3>=1.26.0
 │   │   │   ├── domdf-python-tools>=3.3.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -310,9 +304,9 @@ gunshotmatch-cli
 │   │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   │   └── packaging
 │   │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -321,7 +315,7 @@ gunshotmatch-cli
 │   │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   │   └── numpy>=2.0
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   │   ├── kiwisolver>=1.3.1
@@ -330,29 +324,29 @@ gunshotmatch-cli
 │   │   │   │   │   ├── pillow>=9
 │   │   │   │   │   ├── pyparsing>=3
 │   │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   │   ├── numpy>=1.11
 │   │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   │   ├── certifi
 │   │   │   │   │   ├── cftime
-│   │   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   │   └── packaging
 │   │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   │   └── et-xmlfile
 │   │   │   │   ├── pandas>=1.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -365,9 +359,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -380,9 +374,9 @@ gunshotmatch-cli
 │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   └── sdjson>=0.2.6
 │   │   │       ├── domdf-python-tools>=2.5.2
-│   │   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │       │   │   └── zipp>=3.20
-│   │   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │       │   ├── natsort>=7.0.1
 │   │   │       │   └── typing-extensions>=3.7.4.1
@@ -391,9 +385,9 @@ gunshotmatch-cli
 │   │   │   └── numpy<2.8,>=2.0.0
 │   │   ├── sdjson>=0.4.0
 │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -407,7 +401,7 @@ gunshotmatch-cli
 │   │   ├── numpy>=1.23.2; python_version == "3.11"
 │   │   ├── numpy>=1.22.4; python_version < "3.11"
 │   │   ├── python-dateutil>=2.8.2
-│   │   │   └── six>=1.5
+│   │   │   └── tzdata
 │   │   ├── pytz>=2020.1
 │   │   └── tzdata>=2022.7
 │   ├── pymassspec>=2.3.0
@@ -418,9 +412,9 @@ gunshotmatch-cli
 │   │   ├── deprecation>=2.1.0
 │   │   │   └── packaging
 │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -429,7 +423,7 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   └── numpy>=1.25
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── cycler>=0.10
 │   │   │   ├── fonttools>=4.28.2
 │   │   │   ├── kiwisolver>=1.3.1
@@ -438,29 +432,29 @@ gunshotmatch-cli
 │   │   │   ├── pillow>=9
 │   │   │   ├── pyparsing>=3
 │   │   │   └── python-dateutil>=2.7
-│   │   │       └── six>=1.5
+│   │   │       └── tzdata
 │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   ├── cycler>=0.10
 │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   ├── numpy>=1.11
 │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   └── python-dateutil>=2.1
-│   │   │       └── six>=1.5
+│   │   │       └── tzdata
 │   │   ├── netcdf4>=1.5.0
 │   │   │   ├── certifi
 │   │   │   ├── cftime
-│   │   │   │   └── numpy>=1.21.2
-│   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   └── numpy>=1.23.2
+│   │   │   ├── numpy>=1.23.2
+│   │   │   └── packaging
 │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   ├── openpyxl>=2.6.2
 │   │   │   └── et-xmlfile
 │   │   ├── pandas>=1.0.0
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -473,9 +467,9 @@ gunshotmatch-cli
 │   │   │   └── numpy<2.8,>=2.0.0
 │   │   ├── sdjson>=0.3.0
 │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -488,17 +482,17 @@ gunshotmatch-cli
 │   │   │   ├── apeye>=0.9.1
 │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   └── idna>=2.5
 │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -516,9 +510,9 @@ gunshotmatch-cli
 │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -530,13 +524,13 @@ gunshotmatch-cli
 │   │   │   ├── numpy>=1.22
 │   │   │   ├── pandas>=2.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── quantities>=0.12.4
-│   │   │   │   └── numpy>=1.24
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── requests>=2.31.0
 │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   ├── charset_normalizer<4,>=2
@@ -552,9 +546,9 @@ gunshotmatch-cli
 │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   └── urllib3>=1.26.0
 │   │   ├── domdf-python-tools>=3.3.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -570,9 +564,9 @@ gunshotmatch-cli
 │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   └── packaging
 │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -581,7 +575,7 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   ├── kiwisolver>=1.3.1
@@ -590,29 +584,29 @@ gunshotmatch-cli
 │   │   │   │   ├── pillow>=9
 │   │   │   │   ├── pyparsing>=3
 │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   ├── numpy>=1.11
 │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   ├── certifi
 │   │   │   │   ├── cftime
-│   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   └── packaging
 │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   └── et-xmlfile
 │   │   │   ├── pandas>=1.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -625,9 +619,9 @@ gunshotmatch-cli
 │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -640,25 +634,26 @@ gunshotmatch-cli
 │   │   │   └── urllib3<3,>=1.26
 │   │   └── sdjson>=0.2.6
 │   │       ├── domdf-python-tools>=2.5.2
-│   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │       │   │   └── zipp>=3.20
-│   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │       │   ├── natsort>=7.0.1
 │   │       │   └── typing-extensions>=3.7.4.1
 │   │       └── typing-extensions>=3.7.4.3
 │   ├── scikit-learn>=1.3.2
 │   │   ├── joblib>=1.4.0
+│   │   │   └── cloudpickle>=3.0
 │   │   ├── narwhals>=2.0.1
-│   │   ├── numpy>=1.24.1
-│   │   ├── scipy>=1.10.0
+│   │   ├── numpy>=1.26.3
+│   │   ├── scipy>=1.12.0
 │   │   │   └── numpy<2.8,>=2.0.0
 │   │   └── threadpoolctl>=3.5.0
 │   ├── sdjson>=0.4.0
 │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -668,9 +663,9 @@ gunshotmatch-cli
 │   └── typing-extensions>=4.8.0
 ├── gunshotmatch-reports>=0.1.0
 │   ├── domdf-python-tools>=3.8.0.post2
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -680,17 +675,17 @@ gunshotmatch-cli
 │   │   │   ├── apeye>=0.9.1
 │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   └── idna>=2.5
 │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -708,9 +703,9 @@ gunshotmatch-cli
 │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -722,13 +717,13 @@ gunshotmatch-cli
 │   │   │   ├── numpy>=1.22
 │   │   │   ├── pandas>=2.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── quantities>=0.12.4
-│   │   │   │   └── numpy>=1.24
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── requests>=2.31.0
 │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   ├── charset_normalizer<4,>=2
@@ -737,17 +732,17 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=4.1.1
 │   │   ├── dom-toml[config]>=2.2.0
 │   │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -756,9 +751,9 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── mathematical>=0.5.1
 │   │   │   ├── domdf-python-tools>=2.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -766,18 +761,18 @@ gunshotmatch-cli
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── pandas>=1.0.1
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── numpy>=1.22
 │   │   ├── pandas>=2.0.3
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   ├── pymassspec>=2.3.0
@@ -788,9 +783,9 @@ gunshotmatch-cli
 │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   └── packaging
 │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -799,7 +794,7 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   ├── kiwisolver>=1.3.1
@@ -808,29 +803,29 @@ gunshotmatch-cli
 │   │   │   │   ├── pillow>=9
 │   │   │   │   ├── pyparsing>=3
 │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   ├── numpy>=1.11
 │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   ├── certifi
 │   │   │   │   ├── cftime
-│   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   └── packaging
 │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   └── et-xmlfile
 │   │   │   ├── pandas>=1.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -843,9 +838,9 @@ gunshotmatch-cli
 │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -858,17 +853,17 @@ gunshotmatch-cli
 │   │   │   │   ├── apeye>=0.9.1
 │   │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   │   └── idna>=2.5
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -886,9 +881,9 @@ gunshotmatch-cli
 │   │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -900,13 +895,13 @@ gunshotmatch-cli
 │   │   │   │   ├── numpy>=1.22
 │   │   │   │   ├── pandas>=2.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── quantities>=0.12.4
-│   │   │   │   │   └── numpy>=1.24
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── requests>=2.31.0
 │   │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   │   ├── charset_normalizer<4,>=2
@@ -922,9 +917,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   │   └── urllib3>=1.26.0
 │   │   │   ├── domdf-python-tools>=3.3.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -940,9 +935,9 @@ gunshotmatch-cli
 │   │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   │   └── packaging
 │   │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -951,7 +946,7 @@ gunshotmatch-cli
 │   │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   │   └── numpy>=2.0
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   │   ├── kiwisolver>=1.3.1
@@ -960,29 +955,29 @@ gunshotmatch-cli
 │   │   │   │   │   ├── pillow>=9
 │   │   │   │   │   ├── pyparsing>=3
 │   │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   │   ├── numpy>=1.11
 │   │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   │   ├── certifi
 │   │   │   │   │   ├── cftime
-│   │   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   │   └── packaging
 │   │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   │   └── et-xmlfile
 │   │   │   │   ├── pandas>=1.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -995,9 +990,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1010,9 +1005,9 @@ gunshotmatch-cli
 │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   └── sdjson>=0.2.6
 │   │   │       ├── domdf-python-tools>=2.5.2
-│   │   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │       │   │   └── zipp>=3.20
-│   │   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │       │   ├── natsort>=7.0.1
 │   │   │       │   └── typing-extensions>=3.7.4.1
@@ -1021,9 +1016,9 @@ gunshotmatch-cli
 │   │   │   └── numpy<2.8,>=2.0.0
 │   │   ├── sdjson>=0.4.0
 │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1033,9 +1028,9 @@ gunshotmatch-cli
 │   │   └── typing-extensions>=4.12.2
 │   ├── libgunshotmatch-mpl>=0.6.0
 │   │   ├── domdf-python-tools>=3.8.0.post2
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1045,17 +1040,17 @@ gunshotmatch-cli
 │   │   │   │   ├── apeye>=0.9.1
 │   │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   │   └── idna>=2.5
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1073,9 +1068,9 @@ gunshotmatch-cli
 │   │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1087,13 +1082,13 @@ gunshotmatch-cli
 │   │   │   │   ├── numpy>=1.22
 │   │   │   │   ├── pandas>=2.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── quantities>=0.12.4
-│   │   │   │   │   └── numpy>=1.24
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── requests>=2.31.0
 │   │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   │   ├── charset_normalizer<4,>=2
@@ -1102,17 +1097,17 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=4.1.1
 │   │   │   ├── dom-toml[config]>=2.2.0
 │   │   │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1121,9 +1116,9 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── mathematical>=0.5.1
 │   │   │   │   ├── domdf-python-tools>=2.7.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1131,18 +1126,18 @@ gunshotmatch-cli
 │   │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   │   ├── pandas>=1.0.1
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── numpy>=1.22
 │   │   │   ├── pandas>=2.0.3
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── pymassspec>=2.3.0
@@ -1153,9 +1148,9 @@ gunshotmatch-cli
 │   │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   │   └── packaging
 │   │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1164,7 +1159,7 @@ gunshotmatch-cli
 │   │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   │   └── numpy>=2.0
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   │   ├── kiwisolver>=1.3.1
@@ -1173,29 +1168,29 @@ gunshotmatch-cli
 │   │   │   │   │   ├── pillow>=9
 │   │   │   │   │   ├── pyparsing>=3
 │   │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   │   ├── numpy>=1.11
 │   │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   │   ├── certifi
 │   │   │   │   │   ├── cftime
-│   │   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   │   └── packaging
 │   │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   │   └── et-xmlfile
 │   │   │   │   ├── pandas>=1.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -1208,9 +1203,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1223,17 +1218,17 @@ gunshotmatch-cli
 │   │   │   │   │   ├── apeye>=0.9.1
 │   │   │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   │   │   └── idna>=2.5
 │   │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1251,9 +1246,9 @@ gunshotmatch-cli
 │   │   │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1265,13 +1260,13 @@ gunshotmatch-cli
 │   │   │   │   │   ├── numpy>=1.22
 │   │   │   │   │   ├── pandas>=2.0.0
 │   │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   │   └── tzdata
 │   │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   │   ├── quantities>=0.12.4
-│   │   │   │   │   │   └── numpy>=1.24
+│   │   │   │   │   │   └── numpy>=2.0
 │   │   │   │   │   ├── requests>=2.31.0
 │   │   │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   │   │   ├── charset_normalizer<4,>=2
@@ -1287,9 +1282,9 @@ gunshotmatch-cli
 │   │   │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   │   │   └── urllib3>=1.26.0
 │   │   │   │   ├── domdf-python-tools>=3.3.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1305,9 +1300,9 @@ gunshotmatch-cli
 │   │   │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   │   │   └── packaging
 │   │   │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1316,7 +1311,7 @@ gunshotmatch-cli
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   │   │   └── numpy>=2.0
 │   │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   │   │   ├── kiwisolver>=1.3.1
@@ -1325,29 +1320,29 @@ gunshotmatch-cli
 │   │   │   │   │   │   ├── pillow>=9
 │   │   │   │   │   │   ├── pyparsing>=3
 │   │   │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │   │   │       └── six>=1.5
+│   │   │   │   │   │       └── tzdata
 │   │   │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   │   │   ├── numpy>=1.11
 │   │   │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │   │   │       └── six>=1.5
+│   │   │   │   │   │       └── tzdata
 │   │   │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   │   │   ├── certifi
 │   │   │   │   │   │   ├── cftime
-│   │   │   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   │   │   └── packaging
 │   │   │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   │   │   └── et-xmlfile
 │   │   │   │   │   ├── pandas>=1.0.0
 │   │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   │   └── tzdata
 │   │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -1360,9 +1355,9 @@ gunshotmatch-cli
 │   │   │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1375,9 +1370,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   │   └── sdjson>=0.2.6
 │   │   │   │       ├── domdf-python-tools>=2.5.2
-│   │   │   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │       │   │   └── zipp>=3.20
-│   │   │   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │       │   ├── natsort>=7.0.1
 │   │   │   │       │   └── typing-extensions>=3.7.4.1
@@ -1386,9 +1381,9 @@ gunshotmatch-cli
 │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   ├── sdjson>=0.4.0
 │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1398,7 +1393,7 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=4.12.2
 │   │   ├── matplotlib>=3.7.2
 │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   └── numpy>=1.25
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── cycler>=0.10
 │   │   │   ├── fonttools>=4.28.2
 │   │   │   ├── kiwisolver>=1.3.1
@@ -1407,12 +1402,12 @@ gunshotmatch-cli
 │   │   │   ├── pillow>=9
 │   │   │   ├── pyparsing>=3
 │   │   │   └── python-dateutil>=2.7
-│   │   │       └── six>=1.5
+│   │   │       └── tzdata
 │   │   ├── numpy>=1.24.4
 │   │   └── textalloc>=0.0.9
 │   │       ├── matplotlib
 │   │       │   ├── contourpy>=1.0.1
-│   │       │   │   └── numpy>=1.25
+│   │       │   │   └── numpy>=2.0
 │   │       │   ├── cycler>=0.10
 │   │       │   ├── fonttools>=4.28.2
 │   │       │   ├── kiwisolver>=1.3.1
@@ -1421,14 +1416,14 @@ gunshotmatch-cli
 │   │       │   ├── pillow>=9
 │   │       │   ├── pyparsing>=3
 │   │       │   └── python-dateutil>=2.7
-│   │       │       └── six>=1.5
+│   │       │       └── tzdata
 │   │       ├── numpy
 │   │       ├── packaging
 │   │       └── tqdm; python_version > "3.6"
 │   │           └── colorama; platform_system == "Windows"
 │   ├── matplotlib>=3.7.2
 │   │   ├── contourpy>=1.0.1
-│   │   │   └── numpy>=1.25
+│   │   │   └── numpy>=2.0
 │   │   ├── cycler>=0.10
 │   │   ├── fonttools>=4.28.2
 │   │   ├── kiwisolver>=1.3.1
@@ -1437,10 +1432,10 @@ gunshotmatch-cli
 │   │   ├── pillow>=9
 │   │   ├── pyparsing>=3
 │   │   └── python-dateutil>=2.7
-│   │       └── six>=1.5
+│   │       └── tzdata
 │   ├── reportlab>=4.0.9
 │   │   ├── charset-normalizer
-│   │   └── pillow>=9.0.0
+│   │   └── pillow>=13.0.0
 │   └── svglib>=1.5.1
 │       ├── cssselect2>=0.2.0
 │       │   ├── tinycss2
@@ -1450,7 +1445,7 @@ gunshotmatch-cli
 │       ├── pillow>=9.0.0
 │       ├── reportlab>=4.4.3
 │       │   ├── charset-normalizer
-│       │   └── pillow>=9.0.0
+│       │   └── pillow>=13.0.0
 │       └── tinycss2>=0.6.0
 │           └── webencodings>=0.4
 ├── libgunshotmatch>=0.12.0
@@ -1459,17 +1454,17 @@ gunshotmatch-cli
 │   │   ├── apeye>=0.9.1
 │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   └── idna>=2.5
 │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1487,9 +1482,9 @@ gunshotmatch-cli
 │   │   │       ├── idna<4,>=2.5
 │   │   │       └── urllib3<3,>=1.26
 │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1501,13 +1496,13 @@ gunshotmatch-cli
 │   │   ├── numpy>=1.22
 │   │   ├── pandas>=2.0.0
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   ├── quantities>=0.12.4
-│   │   │   └── numpy>=1.24
+│   │   │   └── numpy>=2.0
 │   │   ├── requests>=2.31.0
 │   │   │   ├── certifi>=2023.5.7
 │   │   │   ├── charset_normalizer<4,>=2
@@ -1516,17 +1511,17 @@ gunshotmatch-cli
 │   │   └── typing-extensions>=4.1.1
 │   ├── dom-toml[config]>=2.2.0
 │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
 │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   ├── domdf-python-tools>=3.6.1
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -1535,9 +1530,9 @@ gunshotmatch-cli
 │   │   └── typing-extensions>=3.7.4.3
 │   ├── mathematical>=0.5.1
 │   │   ├── domdf-python-tools>=2.7.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1545,18 +1540,18 @@ gunshotmatch-cli
 │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   ├── pandas>=1.0.1
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   └── typing-extensions>=3.7.4.3
 │   ├── numpy>=1.22
 │   ├── pandas>=2.0.3
 │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   ├── python-dateutil>=2.8.2
-│   │   │   └── six>=1.5
+│   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   ├── python-dateutil>=2.9.0
+│   │   │   └── tzdata
 │   │   ├── tzdata; sys_platform == "win32"
 │   │   └── tzdata; sys_platform == "emscripten"
 │   ├── pymassspec>=2.3.0
@@ -1567,9 +1562,9 @@ gunshotmatch-cli
 │   │   ├── deprecation>=2.1.0
 │   │   │   └── packaging
 │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1578,7 +1573,7 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   └── numpy>=1.25
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── cycler>=0.10
 │   │   │   ├── fonttools>=4.28.2
 │   │   │   ├── kiwisolver>=1.3.1
@@ -1587,29 +1582,29 @@ gunshotmatch-cli
 │   │   │   ├── pillow>=9
 │   │   │   ├── pyparsing>=3
 │   │   │   └── python-dateutil>=2.7
-│   │   │       └── six>=1.5
+│   │   │       └── tzdata
 │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   ├── cycler>=0.10
 │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   ├── numpy>=1.11
 │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   └── python-dateutil>=2.1
-│   │   │       └── six>=1.5
+│   │   │       └── tzdata
 │   │   ├── netcdf4>=1.5.0
 │   │   │   ├── certifi
 │   │   │   ├── cftime
-│   │   │   │   └── numpy>=1.21.2
-│   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   └── numpy>=1.23.2
+│   │   │   ├── numpy>=1.23.2
+│   │   │   └── packaging
 │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   ├── openpyxl>=2.6.2
 │   │   │   └── et-xmlfile
 │   │   ├── pandas>=1.0.0
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -1622,9 +1617,9 @@ gunshotmatch-cli
 │   │   │   └── numpy<2.8,>=2.0.0
 │   │   ├── sdjson>=0.3.0
 │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1637,17 +1632,17 @@ gunshotmatch-cli
 │   │   │   ├── apeye>=0.9.1
 │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   └── idna>=2.5
 │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1665,9 +1660,9 @@ gunshotmatch-cli
 │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1679,13 +1674,13 @@ gunshotmatch-cli
 │   │   │   ├── numpy>=1.22
 │   │   │   ├── pandas>=2.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── quantities>=0.12.4
-│   │   │   │   └── numpy>=1.24
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── requests>=2.31.0
 │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   ├── charset_normalizer<4,>=2
@@ -1701,9 +1696,9 @@ gunshotmatch-cli
 │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   └── urllib3>=1.26.0
 │   │   ├── domdf-python-tools>=3.3.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1719,9 +1714,9 @@ gunshotmatch-cli
 │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   └── packaging
 │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1730,7 +1725,7 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   ├── kiwisolver>=1.3.1
@@ -1739,29 +1734,29 @@ gunshotmatch-cli
 │   │   │   │   ├── pillow>=9
 │   │   │   │   ├── pyparsing>=3
 │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   ├── numpy>=1.11
 │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   ├── certifi
 │   │   │   │   ├── cftime
-│   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   └── packaging
 │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   └── et-xmlfile
 │   │   │   ├── pandas>=1.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -1774,9 +1769,9 @@ gunshotmatch-cli
 │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1789,9 +1784,9 @@ gunshotmatch-cli
 │   │   │   └── urllib3<3,>=1.26
 │   │   └── sdjson>=0.2.6
 │   │       ├── domdf-python-tools>=2.5.2
-│   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │       │   │   └── zipp>=3.20
-│   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │       │   ├── natsort>=7.0.1
 │   │       │   └── typing-extensions>=3.7.4.1
@@ -1800,9 +1795,9 @@ gunshotmatch-cli
 │   │   └── numpy<2.8,>=2.0.0
 │   ├── sdjson>=0.4.0
 │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1812,9 +1807,9 @@ gunshotmatch-cli
 │   └── typing-extensions>=4.12.2
 ├── libgunshotmatch-mpl>=0.1.0.post1
 │   ├── domdf-python-tools>=3.8.0.post2
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -1824,17 +1819,17 @@ gunshotmatch-cli
 │   │   │   ├── apeye>=0.9.1
 │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   └── idna>=2.5
 │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1852,9 +1847,9 @@ gunshotmatch-cli
 │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1866,13 +1861,13 @@ gunshotmatch-cli
 │   │   │   ├── numpy>=1.22
 │   │   │   ├── pandas>=2.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── quantities>=0.12.4
-│   │   │   │   └── numpy>=1.24
+│   │   │   │   └── numpy>=2.0
 │   │   │   ├── requests>=2.31.0
 │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   ├── charset_normalizer<4,>=2
@@ -1881,17 +1876,17 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=4.1.1
 │   │   ├── dom-toml[config]>=2.2.0
 │   │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -1900,9 +1895,9 @@ gunshotmatch-cli
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── mathematical>=0.5.1
 │   │   │   ├── domdf-python-tools>=2.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1910,18 +1905,18 @@ gunshotmatch-cli
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── pandas>=1.0.1
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   └── typing-extensions>=3.7.4.3
 │   │   ├── numpy>=1.22
 │   │   ├── pandas>=2.0.3
 │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   └── six>=1.5
+│   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   └── tzdata
 │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   ├── pymassspec>=2.3.0
@@ -1932,9 +1927,9 @@ gunshotmatch-cli
 │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   └── packaging
 │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -1943,7 +1938,7 @@ gunshotmatch-cli
 │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   ├── kiwisolver>=1.3.1
@@ -1952,29 +1947,29 @@ gunshotmatch-cli
 │   │   │   │   ├── pillow>=9
 │   │   │   │   ├── pyparsing>=3
 │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   ├── cycler>=0.10
 │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   ├── numpy>=1.11
 │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │       └── six>=1.5
+│   │   │   │       └── tzdata
 │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   ├── certifi
 │   │   │   │   ├── cftime
-│   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   └── packaging
 │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   └── et-xmlfile
 │   │   │   ├── pandas>=1.0.0
 │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   └── six>=1.5
+│   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   └── tzdata
 │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -1987,9 +1982,9 @@ gunshotmatch-cli
 │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2002,17 +1997,17 @@ gunshotmatch-cli
 │   │   │   │   ├── apeye>=0.9.1
 │   │   │   │   │   ├── apeye-core>=1.0.0b2
 │   │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   │   │   │   └── idna>=2.5
 │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2030,9 +2025,9 @@ gunshotmatch-cli
 │   │   │   │   │       ├── idna<4,>=2.5
 │   │   │   │   │       └── urllib3<3,>=1.26
 │   │   │   │   ├── domdf-python-tools>=3.6.1
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2044,13 +2039,13 @@ gunshotmatch-cli
 │   │   │   │   ├── numpy>=1.22
 │   │   │   │   ├── pandas>=2.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── quantities>=0.12.4
-│   │   │   │   │   └── numpy>=1.24
+│   │   │   │   │   └── numpy>=2.0
 │   │   │   │   ├── requests>=2.31.0
 │   │   │   │   │   ├── certifi>=2023.5.7
 │   │   │   │   │   ├── charset_normalizer<4,>=2
@@ -2066,9 +2061,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   │   └── urllib3>=1.26.0
 │   │   │   ├── domdf-python-tools>=3.3.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2084,9 +2079,9 @@ gunshotmatch-cli
 │   │   │   │   ├── deprecation>=2.1.0
 │   │   │   │   │   └── packaging
 │   │   │   │   ├── domdf-python-tools>=1.7.0
-│   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2095,7 +2090,7 @@ gunshotmatch-cli
 │   │   │   │   │   └── typing-extensions>=3.7.4.3
 │   │   │   │   ├── matplotlib>=3.2.2; platform_machine != "aarch64" or python_version > "3.6"
 │   │   │   │   │   ├── contourpy>=1.0.1
-│   │   │   │   │   │   └── numpy>=1.25
+│   │   │   │   │   │   └── numpy>=2.0
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── fonttools>=4.28.2
 │   │   │   │   │   ├── kiwisolver>=1.3.1
@@ -2104,29 +2099,29 @@ gunshotmatch-cli
 │   │   │   │   │   ├── pillow>=9
 │   │   │   │   │   ├── pyparsing>=3
 │   │   │   │   │   └── python-dateutil>=2.7
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── matplotlib==3.2.2; platform_machine == "aarch64" and python_version == "3.6"
 │   │   │   │   │   ├── cycler>=0.10
 │   │   │   │   │   ├── kiwisolver>=1.0.1
 │   │   │   │   │   ├── numpy>=1.11
 │   │   │   │   │   ├── pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1
 │   │   │   │   │   └── python-dateutil>=2.1
-│   │   │   │   │       └── six>=1.5
+│   │   │   │   │       └── tzdata
 │   │   │   │   ├── netcdf4>=1.5.0
 │   │   │   │   │   ├── certifi
 │   │   │   │   │   ├── cftime
-│   │   │   │   │   │   └── numpy>=1.21.2
-│   │   │   │   │   ├── numpy>=2.3.0; platform_system == "Windows" and platform_machine == "ARM64"
-│   │   │   │   │   └── numpy>=1.21.2; platform_system != "Windows" or platform_machine != "ARM64"
+│   │   │   │   │   │   └── numpy>=1.23.2
+│   │   │   │   │   ├── numpy>=1.23.2
+│   │   │   │   │   └── packaging
 │   │   │   │   ├── numpy>=1.19.2; platform_system != "Windows"
 │   │   │   │   ├── numpy!=1.19.4,>=1.19.3; platform_system == "Windows"
 │   │   │   │   ├── openpyxl>=2.6.2
 │   │   │   │   │   └── et-xmlfile
 │   │   │   │   ├── pandas>=1.0.0
 │   │   │   │   │   ├── numpy>=2.3.3; python_version >= "3.14"
-│   │   │   │   │   ├── numpy>=1.26.0; python_version < "3.14"
-│   │   │   │   │   ├── python-dateutil>=2.8.2
-│   │   │   │   │   │   └── six>=1.5
+│   │   │   │   │   ├── numpy>=2.0.2; python_version < "3.14"
+│   │   │   │   │   ├── python-dateutil>=2.9.0
+│   │   │   │   │   │   └── tzdata
 │   │   │   │   │   ├── tzdata; sys_platform == "win32"
 │   │   │   │   │   └── tzdata; sys_platform == "emscripten"
 │   │   │   │   ├── pymzml>=2.2.1; python_version >= "3.8"
@@ -2139,9 +2134,9 @@ gunshotmatch-cli
 │   │   │   │   │   └── numpy<2.8,>=2.0.0
 │   │   │   │   ├── sdjson>=0.3.0
 │   │   │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2154,9 +2149,9 @@ gunshotmatch-cli
 │   │   │   │   └── urllib3<3,>=1.26
 │   │   │   └── sdjson>=0.2.6
 │   │   │       ├── domdf-python-tools>=2.5.2
-│   │   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │       │   │   └── zipp>=3.20
-│   │   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │       │   ├── natsort>=7.0.1
 │   │   │       │   └── typing-extensions>=3.7.4.1
@@ -2165,9 +2160,9 @@ gunshotmatch-cli
 │   │   │   └── numpy<2.8,>=2.0.0
 │   │   ├── sdjson>=0.4.0
 │   │   │   ├── domdf-python-tools>=2.5.2
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -2177,7 +2172,7 @@ gunshotmatch-cli
 │   │   └── typing-extensions>=4.12.2
 │   ├── matplotlib>=3.7.2
 │   │   ├── contourpy>=1.0.1
-│   │   │   └── numpy>=1.25
+│   │   │   └── numpy>=2.0
 │   │   ├── cycler>=0.10
 │   │   ├── fonttools>=4.28.2
 │   │   ├── kiwisolver>=1.3.1
@@ -2186,12 +2181,12 @@ gunshotmatch-cli
 │   │   ├── pillow>=9
 │   │   ├── pyparsing>=3
 │   │   └── python-dateutil>=2.7
-│   │       └── six>=1.5
+│   │       └── tzdata
 │   ├── numpy>=1.24.4
 │   └── textalloc>=0.0.9
 │       ├── matplotlib
 │       │   ├── contourpy>=1.0.1
-│       │   │   └── numpy>=1.25
+│       │   │   └── numpy>=2.0
 │       │   ├── cycler>=0.10
 │       │   ├── fonttools>=4.28.2
 │       │   ├── kiwisolver>=1.3.1
@@ -2200,7 +2195,7 @@ gunshotmatch-cli
 │       │   ├── pillow>=9
 │       │   ├── pyparsing>=3
 │       │   └── python-dateutil>=2.7
-│       │       └── six>=1.5
+│       │       └── tzdata
 │       ├── numpy
 │       ├── packaging
 │       └── tqdm; python_version > "3.6"
@@ -2208,16 +2203,17 @@ gunshotmatch-cli
 ├── numpy>=1.22
 ├── scikit-learn>=1.3.2
 │   ├── joblib>=1.4.0
+│   │   └── cloudpickle>=3.0
 │   ├── narwhals>=2.0.1
-│   ├── numpy>=1.24.1
-│   ├── scipy>=1.10.0
+│   ├── numpy>=1.26.3
+│   ├── scipy>=1.12.0
 │   │   └── numpy<2.8,>=2.0.0
 │   └── threadpoolctl>=3.5.0
 └── sdjson>=0.4.0
     ├── domdf-python-tools>=2.5.2
-    │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   └── zipp>=3.20
-    │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   ├── natsort>=7.0.1
     │   └── typing-extensions>=3.7.4.1

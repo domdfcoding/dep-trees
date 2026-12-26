@@ -2,17 +2,17 @@ repo-helper-pycharm
 ├── apeye>=0.4.1
 │   ├── apeye-core>=1.0.0b2
 │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
 │   │   └── idna>=2.5
 │   ├── domdf-python-tools>=2.6.0
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -24,28 +24,22 @@ repo-helper-pycharm
 │       └── urllib3<3,>=1.26
 ├── appdirs>=1.4.4
 ├── click>=7.1.2
-│   └── colorama; platform_system == "Windows"
 ├── consolekit>=1.0.0
 │   ├── click>=7.1.2
-│   │   └── colorama; platform_system == "Windows"
 │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-│   ├── deprecation-alias>=0.1.1
-│   │   ├── deprecation>=2.1.0
-│   │   │   └── packaging
-│   │   └── packaging>=20.4
 │   ├── domdf-python-tools>=3.8.0
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
 │   ├── mistletoe>=0.7.2
 │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
 ├── domdf-python-tools>=2.4.0
-│   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   └── zipp>=3.20
-│   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   ├── natsort>=7.0.1
 │   └── typing-extensions>=3.7.4.1
@@ -54,17 +48,17 @@ repo-helper-pycharm
     ├── apeye>=1.0.0
     │   ├── apeye-core>=1.0.0b2
     │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
     │   │   └── idna>=2.5
     │   ├── domdf-python-tools>=2.6.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -78,9 +72,9 @@ repo-helper-pycharm
     ├── click==7.1.2
     ├── configconfig>=0.5.0
     │   ├── domdf-python-tools>=0.10.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -104,16 +98,11 @@ repo-helper-pycharm
     │       └── typing-extensions>=3.7.4
     ├── consolekit>=1.2.2
     │   ├── click>=7.1.2
-    │   │   └── colorama; platform_system == "Windows"
     │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-    │   ├── deprecation-alias>=0.1.1
-    │   │   ├── deprecation>=2.1.0
-    │   │   │   └── packaging
-    │   │   └── packaging>=20.4
     │   ├── domdf-python-tools>=3.8.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -121,9 +110,9 @@ repo-helper-pycharm
     │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
     ├── dict2css>=0.2.0
     │   ├── domdf-python-tools>=2.2.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -131,17 +120,17 @@ repo-helper-pycharm
     │       └── webencodings>=0.4
     ├── dom-toml>=2.0.0
     │   ├── domdf-python-tools>=2.8.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
     │   └── tomli>=1.2.3; python_version < "3.11"
     ├── domdf-python-tools>=3.2.0
-    │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   └── zipp>=3.20
-    │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   ├── natsort>=7.0.1
     │   └── typing-extensions>=3.7.4.1
@@ -150,23 +139,18 @@ repo-helper-pycharm
     │   └── urllib3>=2.2.2
     ├── first>=2.0.2
     ├── isort>=5.5.2
+    │   └── mypy-extensions>=1.1.0
     ├── jinja2>=2.11.3
     │   └── MarkupSafe>=2.0
     ├── mkrecipe>=0.3.0
     │   ├── click>=7.1.2
-    │   │   └── colorama; platform_system == "Windows"
     │   ├── consolekit>=1.2.0
     │   │   ├── click>=7.1.2
-    │   │   │   └── colorama; platform_system == "Windows"
     │   │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-    │   │   ├── deprecation-alias>=0.1.1
-    │   │   │   ├── deprecation>=2.1.0
-    │   │   │   │   └── packaging
-    │   │   │   └── packaging>=20.4
     │   │   ├── domdf-python-tools>=3.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -174,17 +158,17 @@ repo-helper-pycharm
     │   │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
     │   ├── dom-toml>=2.0.0
     │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
     │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   ├── domdf-python-tools>=2.8.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -194,9 +178,9 @@ repo-helper-pycharm
     │   ├── pyproject-parser>=0.11.0
     │   │   ├── apeye-core>=1.0.0
     │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -204,17 +188,17 @@ repo-helper-pycharm
     │   │   ├── attrs>=20.3.0
     │   │   ├── dom-toml>=2.0.0
     │   │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -225,9 +209,9 @@ repo-helper-pycharm
     │   │   ├── shippinglabel>=1.0.0
     │   │   │   ├── dist-meta>=0.1.2
     │   │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -235,17 +219,17 @@ repo-helper-pycharm
     │   │   │   │   └── packaging>=20.9
     │   │   │   ├── dom-toml>=0.2.2
     │   │   │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -255,9 +239,9 @@ repo-helper-pycharm
     │   ├── shippinglabel>=0.15.0
     │   │   ├── dist-meta>=0.1.2
     │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -265,17 +249,17 @@ repo-helper-pycharm
     │   │   │   └── packaging>=20.9
     │   │   ├── dom-toml>=0.2.2
     │   │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -285,17 +269,17 @@ repo-helper-pycharm
     │   │   ├── apeye>=1.0.0
     │   │   │   ├── apeye-core>=1.0.0b2
     │   │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   │   └── idna>=2.5
     │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -306,9 +290,9 @@ repo-helper-pycharm
     │   │   │       ├── idna<4,>=2.5
     │   │   │       └── urllib3<3,>=1.26
     │   │   ├── domdf-python-tools>=3.3.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -317,9 +301,9 @@ repo-helper-pycharm
     │   │   └── shippinglabel>=1.3.0
     │   │       ├── dist-meta>=0.1.2
     │   │       │   ├── domdf-python-tools>=3.1.0
-    │   │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.20
-    │   │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │       │   │   ├── natsort>=7.0.1
     │   │       │   │   └── typing-extensions>=3.7.4.1
@@ -327,17 +311,17 @@ repo-helper-pycharm
     │   │       │   └── packaging>=20.9
     │   │       ├── dom-toml>=0.2.2
     │   │       │   ├── domdf-python-tools>=2.8.0
-    │   │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.20
-    │   │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │       │   │   ├── natsort>=7.0.1
     │   │       │   │   └── typing-extensions>=3.7.4.1
     │   │       │   └── tomli>=1.2.3; python_version < "3.11"
     │   │       ├── domdf-python-tools>=3.1.0
-    │   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │       │   │   └── zipp>=3.20
-    │   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │       │   ├── natsort>=7.0.1
     │   │       │   └── typing-extensions>=3.7.4.1
@@ -347,17 +331,17 @@ repo-helper-pycharm
     │   │   ├── apeye>=1.2.0
     │   │   │   ├── apeye-core>=1.0.0b2
     │   │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   │   └── idna>=2.5
     │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -369,18 +353,18 @@ repo-helper-pycharm
     │   │   │       └── urllib3<3,>=1.26
     │   │   ├── dist-meta>=0.5.0
     │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   ├── handy-archives>=0.1.0
     │   │   │   └── packaging>=20.9
     │   │   ├── domdf-python-tools>=3.3.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -389,17 +373,17 @@ repo-helper-pycharm
     │   │   │   ├── apeye>=1.1.0
     │   │   │   │   ├── apeye-core>=1.0.0b2
     │   │   │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   │   │   └── idna>=2.5
     │   │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -442,9 +426,9 @@ repo-helper-pycharm
     │   │   └── shippinglabel>=1.3.1
     │   │       ├── dist-meta>=0.1.2
     │   │       │   ├── domdf-python-tools>=3.1.0
-    │   │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.20
-    │   │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │       │   │   ├── natsort>=7.0.1
     │   │       │   │   └── typing-extensions>=3.7.4.1
@@ -452,17 +436,17 @@ repo-helper-pycharm
     │   │       │   └── packaging>=20.9
     │   │       ├── dom-toml>=0.2.2
     │   │       │   ├── domdf-python-tools>=2.8.0
-    │   │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.20
-    │   │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │       │   │   ├── natsort>=7.0.1
     │   │       │   │   └── typing-extensions>=3.7.4.1
     │   │       │   └── tomli>=1.2.3; python_version < "3.11"
     │   │       ├── domdf-python-tools>=3.1.0
-    │   │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │       │   │   └── zipp>=3.20
-    │   │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │       │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │       │   ├── natsort>=7.0.1
     │   │       │   └── typing-extensions>=3.7.4.1
@@ -472,19 +456,13 @@ repo-helper-pycharm
     │   └── whey>=0.0.12
     │       ├── attrs>=22.2.0
     │       ├── click>=7.1.2
-    │       │   └── colorama; platform_system == "Windows"
     │       ├── consolekit>=1.4.1
     │       │   ├── click>=7.1.2
-    │       │   │   └── colorama; platform_system == "Windows"
     │       │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-    │       │   ├── deprecation-alias>=0.1.1
-    │       │   │   ├── deprecation>=2.1.0
-    │       │   │   │   └── packaging
-    │       │   │   └── packaging>=20.4
     │       │   ├── domdf-python-tools>=3.8.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
@@ -492,9 +470,9 @@ repo-helper-pycharm
     │       │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
     │       ├── dist-meta>=0.1.0
     │       │   ├── domdf-python-tools>=3.1.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
@@ -502,17 +480,17 @@ repo-helper-pycharm
     │       │   └── packaging>=20.9
     │       ├── dom-toml>=2.0.0
     │       │   ├── domdf-python-tools>=2.8.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
     │       │   └── tomli>=1.2.3; python_version < "3.11"
     │       ├── domdf-python-tools>=2.8.0
-    │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   └── zipp>=3.20
-    │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   ├── natsort>=7.0.1
     │       │   └── typing-extensions>=3.7.4.1
@@ -522,9 +500,9 @@ repo-helper-pycharm
     │       ├── pyproject-parser>=0.11.0
     │       │   ├── apeye-core>=1.0.0
     │       │   │   ├── domdf-python-tools>=2.6.0
-    │       │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   │   └── zipp>=3.20
-    │       │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   │   ├── natsort>=7.0.1
     │       │   │   │   └── typing-extensions>=3.7.4.1
@@ -532,17 +510,17 @@ repo-helper-pycharm
     │       │   ├── attrs>=20.3.0
     │       │   ├── dom-toml>=2.0.0
     │       │   │   ├── domdf-python-tools>=2.8.0
-    │       │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   │   └── zipp>=3.20
-    │       │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   │   ├── natsort>=7.0.1
     │       │   │   │   └── typing-extensions>=3.7.4.1
     │       │   │   └── tomli>=1.2.3; python_version < "3.11"
     │       │   ├── domdf-python-tools>=2.8.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
@@ -553,9 +531,9 @@ repo-helper-pycharm
     │       │   ├── shippinglabel>=1.0.0
     │       │   │   ├── dist-meta>=0.1.2
     │       │   │   │   ├── domdf-python-tools>=3.1.0
-    │       │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   │   │   └── zipp>=3.20
-    │       │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   │   │   ├── natsort>=7.0.1
     │       │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -563,17 +541,17 @@ repo-helper-pycharm
     │       │   │   │   └── packaging>=20.9
     │       │   │   ├── dom-toml>=0.2.2
     │       │   │   │   ├── domdf-python-tools>=2.8.0
-    │       │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   │   │   └── zipp>=3.20
-    │       │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   │   │   ├── natsort>=7.0.1
     │       │   │   │   │   └── typing-extensions>=3.7.4.1
     │       │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │       │   │   ├── domdf-python-tools>=3.1.0
-    │       │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   │   └── zipp>=3.20
-    │       │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   │   ├── natsort>=7.0.1
     │       │   │   │   └── typing-extensions>=3.7.4.1
@@ -583,9 +561,9 @@ repo-helper-pycharm
     │       └── shippinglabel>=0.16.0
     │           ├── dist-meta>=0.1.2
     │           │   ├── domdf-python-tools>=3.1.0
-    │           │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │           │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │           │   │   │   └── zipp>=3.20
-    │           │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │           │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │           │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │           │   │   ├── natsort>=7.0.1
     │           │   │   └── typing-extensions>=3.7.4.1
@@ -593,17 +571,17 @@ repo-helper-pycharm
     │           │   └── packaging>=20.9
     │           ├── dom-toml>=0.2.2
     │           │   ├── domdf-python-tools>=2.8.0
-    │           │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │           │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │           │   │   │   └── zipp>=3.20
-    │           │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │           │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │           │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │           │   │   ├── natsort>=7.0.1
     │           │   │   └── typing-extensions>=3.7.4.1
     │           │   └── tomli>=1.2.3; python_version < "3.11"
     │           ├── domdf-python-tools>=3.1.0
-    │           │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │           │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │           │   │   └── zipp>=3.20
-    │           │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │           │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │           │   │   └── zipp>=3.1.0; python_version < "3.10"
     │           │   ├── natsort>=7.0.1
     │           │   └── typing-extensions>=3.7.4.1
@@ -615,17 +593,17 @@ repo-helper-pycharm
     │   ├── apeye>=1.1.0
     │   │   ├── apeye-core>=1.0.0b2
     │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   └── idna>=2.5
     │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -644,9 +622,9 @@ repo-helper-pycharm
     ├── pyproject-parser>=0.11.0
     │   ├── apeye-core>=1.0.0
     │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -654,17 +632,17 @@ repo-helper-pycharm
     │   ├── attrs>=20.3.0
     │   ├── dom-toml>=2.0.0
     │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
     │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   ├── domdf-python-tools>=2.8.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -675,9 +653,9 @@ repo-helper-pycharm
     │   ├── shippinglabel>=1.0.0
     │   │   ├── dist-meta>=0.1.2
     │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -685,17 +663,17 @@ repo-helper-pycharm
     │   │   │   └── packaging>=20.9
     │   │   ├── dom-toml>=0.2.2
     │   │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -706,9 +684,9 @@ repo-helper-pycharm
     ├── shippinglabel>=1.7.1
     │   ├── dist-meta>=0.1.2
     │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -716,17 +694,17 @@ repo-helper-pycharm
     │   │   └── packaging>=20.9
     │   ├── dom-toml>=0.2.2
     │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
     │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   ├── domdf-python-tools>=3.1.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -736,17 +714,17 @@ repo-helper-pycharm
     │   ├── apeye>=1.0.0
     │   │   ├── apeye-core>=1.0.0b2
     │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   └── idna>=2.5
     │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -757,9 +735,9 @@ repo-helper-pycharm
     │   │       ├── idna<4,>=2.5
     │   │       └── urllib3<3,>=1.26
     │   ├── domdf-python-tools>=3.3.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -768,9 +746,9 @@ repo-helper-pycharm
     │   └── shippinglabel>=1.3.0
     │       ├── dist-meta>=0.1.2
     │       │   ├── domdf-python-tools>=3.1.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
@@ -778,17 +756,17 @@ repo-helper-pycharm
     │       │   └── packaging>=20.9
     │       ├── dom-toml>=0.2.2
     │       │   ├── domdf-python-tools>=2.8.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
     │       │   └── tomli>=1.2.3; python_version < "3.11"
     │       ├── domdf-python-tools>=3.1.0
-    │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   └── zipp>=3.20
-    │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   ├── natsort>=7.0.1
     │       │   └── typing-extensions>=3.7.4.1
@@ -796,28 +774,22 @@ repo-helper-pycharm
     │       └── typing-extensions>=3.7.4.3
     ├── southwark>=0.7.1
     │   ├── click>=7.1.2
-    │   │   └── colorama; platform_system == "Windows"
     │   ├── consolekit>=0.1.2
     │   │   ├── click>=7.1.2
-    │   │   │   └── colorama; platform_system == "Windows"
     │   │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-    │   │   ├── deprecation-alias>=0.1.1
-    │   │   │   ├── deprecation>=2.1.0
-    │   │   │   │   └── packaging
-    │   │   │   └── packaging>=20.4
     │   │   ├── domdf-python-tools>=3.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
     │   │   ├── mistletoe>=0.7.2
     │   │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
     │   ├── domdf-python-tools>=2.7.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -831,19 +803,13 @@ repo-helper-pycharm
     ├── whey>=0.0.17
     │   ├── attrs>=22.2.0
     │   ├── click>=7.1.2
-    │   │   └── colorama; platform_system == "Windows"
     │   ├── consolekit>=1.4.1
     │   │   ├── click>=7.1.2
-    │   │   │   └── colorama; platform_system == "Windows"
     │   │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-    │   │   ├── deprecation-alias>=0.1.1
-    │   │   │   ├── deprecation>=2.1.0
-    │   │   │   │   └── packaging
-    │   │   │   └── packaging>=20.4
     │   │   ├── domdf-python-tools>=3.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -851,9 +817,9 @@ repo-helper-pycharm
     │   │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
     │   ├── dist-meta>=0.1.0
     │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -861,17 +827,17 @@ repo-helper-pycharm
     │   │   └── packaging>=20.9
     │   ├── dom-toml>=2.0.0
     │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
     │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   ├── domdf-python-tools>=2.8.0
-    │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   └── zipp>=3.20
-    │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   ├── natsort>=7.0.1
     │   │   └── typing-extensions>=3.7.4.1
@@ -881,9 +847,9 @@ repo-helper-pycharm
     │   ├── pyproject-parser>=0.11.0
     │   │   ├── apeye-core>=1.0.0
     │   │   │   ├── domdf-python-tools>=2.6.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -891,17 +857,17 @@ repo-helper-pycharm
     │   │   ├── attrs>=20.3.0
     │   │   ├── dom-toml>=2.0.0
     │   │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.20
-    │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   ├── natsort>=7.0.1
     │   │   │   └── typing-extensions>=3.7.4.1
@@ -912,9 +878,9 @@ repo-helper-pycharm
     │   │   ├── shippinglabel>=1.0.0
     │   │   │   ├── dist-meta>=0.1.2
     │   │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -922,17 +888,17 @@ repo-helper-pycharm
     │   │   │   │   └── packaging>=20.9
     │   │   │   ├── dom-toml>=0.2.2
     │   │   │   │   ├── domdf-python-tools>=2.8.0
-    │   │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   │   └── typing-extensions>=3.7.4.1
     │   │   │   │   └── tomli>=1.2.3; python_version < "3.11"
     │   │   │   ├── domdf-python-tools>=3.1.0
-    │   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.20
-    │   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │   │   │   │   ├── natsort>=7.0.1
     │   │   │   │   └── typing-extensions>=3.7.4.1
@@ -942,9 +908,9 @@ repo-helper-pycharm
     │   └── shippinglabel>=0.16.0
     │       ├── dist-meta>=0.1.2
     │       │   ├── domdf-python-tools>=3.1.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
@@ -952,17 +918,17 @@ repo-helper-pycharm
     │       │   └── packaging>=20.9
     │       ├── dom-toml>=0.2.2
     │       │   ├── domdf-python-tools>=2.8.0
-    │       │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.20
-    │       │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   │   ├── natsort>=7.0.1
     │       │   │   └── typing-extensions>=3.7.4.1
     │       │   └── tomli>=1.2.3; python_version < "3.11"
     │       ├── domdf-python-tools>=3.1.0
-    │       │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+    │       │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
     │       │   │   └── zipp>=3.20
-    │       │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+    │       │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
     │       │   │   └── zipp>=3.1.0; python_version < "3.10"
     │       │   ├── natsort>=7.0.1
     │       │   └── typing-extensions>=3.7.4.1
@@ -970,28 +936,22 @@ repo-helper-pycharm
     │       └── typing-extensions>=3.7.4.3
     └── yapf-isort>=0.5.2
         ├── click>=7.1.2
-        │   └── colorama; platform_system == "Windows"
         ├── consolekit>=0.3.0
         │   ├── click>=7.1.2
-        │   │   └── colorama; platform_system == "Windows"
         │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-        │   ├── deprecation-alias>=0.1.1
-        │   │   ├── deprecation>=2.1.0
-        │   │   │   └── packaging
-        │   │   └── packaging>=20.4
         │   ├── domdf-python-tools>=3.8.0
-        │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+        │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
         │   │   │   └── zipp>=3.20
-        │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+        │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
         │   │   │   └── zipp>=3.1.0; python_version < "3.10"
         │   │   ├── natsort>=7.0.1
         │   │   └── typing-extensions>=3.7.4.1
         │   ├── mistletoe>=0.7.2
         │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
         ├── domdf-python-tools>=0.10.0
-        │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+        │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
         │   │   └── zipp>=3.20
-        │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+        │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
         │   │   └── zipp>=3.1.0; python_version < "3.10"
         │   ├── natsort>=7.0.1
         │   └── typing-extensions>=3.7.4.1
@@ -999,9 +959,9 @@ repo-helper-pycharm
             ├── astatine>=0.3.1
             │   ├── asttokens>=1.1
             │   └── domdf-python-tools>=2.7.0
-            │       ├── importlib-metadata>=3.6.0; python_version < "3.9"
+            │       ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
             │       │   └── zipp>=3.20
-            │       ├── importlib-resources>=3.0.0; python_version < "3.9"
+            │       ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
             │       │   └── zipp>=3.1.0; python_version < "3.10"
             │       ├── natsort>=7.0.1
             │       └── typing-extensions>=3.7.4.1
@@ -1009,9 +969,9 @@ repo-helper-pycharm
             ├── attr-utils>=0.5.5
             │   ├── attrs>=21.2.0
             │   ├── domdf-python-tools>=3.6.1
-            │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+            │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
             │   │   │   └── zipp>=3.20
-            │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+            │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
             │   │   │   └── zipp>=3.1.0; python_version < "3.10"
             │   │   ├── natsort>=7.0.1
             │   │   └── typing-extensions>=3.7.4.1
@@ -1023,19 +983,13 @@ repo-helper-pycharm
             │       └── typing-extensions>=3.7.4
             ├── attrs>=20.3.0
             ├── click>=7.1.2
-            │   └── colorama; platform_system == "Windows"
             ├── consolekit>=1.0.0
             │   ├── click>=7.1.2
-            │   │   └── colorama; platform_system == "Windows"
             │   ├── colorama>=0.4.3; python_version < "3.10" and platform_system == "Windows"
-            │   ├── deprecation-alias>=0.1.1
-            │   │   ├── deprecation>=2.1.0
-            │   │   │   └── packaging
-            │   │   └── packaging>=20.4
             │   ├── domdf-python-tools>=3.8.0
-            │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+            │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
             │   │   │   └── zipp>=3.20
-            │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+            │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
             │   │   │   └── zipp>=3.1.0; python_version < "3.10"
             │   │   ├── natsort>=7.0.1
             │   │   └── typing-extensions>=3.7.4.1
@@ -1043,21 +997,22 @@ repo-helper-pycharm
             │   └── typing-extensions!=3.10.0.1,>=3.10.0.0
             ├── dom-toml>=2.2.0
             │   ├── domdf-python-tools>=2.8.0
-            │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+            │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
             │   │   │   └── zipp>=3.20
-            │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+            │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
             │   │   │   └── zipp>=3.1.0; python_version < "3.10"
             │   │   ├── natsort>=7.0.1
             │   │   └── typing-extensions>=3.7.4.1
             │   └── tomli>=1.2.3; python_version < "3.11"
             ├── domdf-python-tools>=2.5.0
-            │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+            │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
             │   │   └── zipp>=3.20
-            │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+            │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
             │   │   └── zipp>=3.1.0; python_version < "3.10"
             │   ├── natsort>=7.0.1
             │   └── typing-extensions>=3.7.4.1
             ├── isort>=5.5.2
+            │   └── mypy-extensions>=1.1.0
             ├── prettyprinter>=0.18.0
             │   ├── Pygments>=2.2.0
             │   └── colorful>=0.4.0
@@ -1066,6 +1021,7 @@ repo-helper-pycharm
             ├── typing-extensions>=3.7.4.3
             └── yapf<0.43.0,>=0.30.0
                 ├── importlib-metadata>=6.6.0
+                │   ├── lazy-importer>=0.1; python_version < "3.15"
                 │   └── zipp>=3.20
                 ├── platformdirs>=3.5.1
                 └── tomli>=2.0.1

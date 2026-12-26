@@ -3,8 +3,8 @@ pytest-mypy-plugins-shim
     ├── colorama>=0.4; sys_platform == "win32"
     ├── exceptiongroup>=1; python_version < "3.11"
     │   └── typing-extensions>=4.6.0; python_version < "3.13"
-    ├── iniconfig>=1.0.1
-    ├── packaging>=22
-    ├── pluggy<2,>=1.5
-    ├── pygments>=2.7.2
-    └── tomli>=1; python_version < "3.11"
+    ├── iniconfig>=2
+    ├── packaging>=24
+    ├── pluggy<2,>=1.6
+    ├── pygments>=2.15
+    └── tomli>=2; python_version < "3.11"

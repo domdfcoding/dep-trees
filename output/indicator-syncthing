@@ -1,7 +1,7 @@
 indicator-syncthing
 ├── PyGObject>=3.34.0
 ├── python-dateutil>=2.8.0
-│   └── six>=1.5
+│   └── tzdata
 ├── requests>=2.18.0
 │   ├── certifi>=2023.5.7
 │   ├── charset_normalizer<4,>=2

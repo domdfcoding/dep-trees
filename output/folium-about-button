@@ -1,5 +1,5 @@
 folium-about-button
-├── folium>=0.20.0
+├── folium<1,>=0.20.0
 │   ├── branca>=0.6.0
 │   │   └── jinja2>=3
 │   │       └── MarkupSafe>=2.0

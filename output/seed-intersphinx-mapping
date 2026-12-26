@@ -2,17 +2,17 @@ seed-intersphinx-mapping
 ├── apeye>=1.0.1
 │   ├── apeye-core>=1.0.0b2
 │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
 │   │   └── idna>=2.5
 │   ├── domdf-python-tools>=2.6.0
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -24,18 +24,18 @@ seed-intersphinx-mapping
 │       └── urllib3<3,>=1.26
 ├── dist-meta>=0.1.2
 │   ├── domdf-python-tools>=3.1.0
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
 │   ├── handy-archives>=0.1.0
 │   └── packaging>=20.9
 ├── domdf-python-tools>=3.1.0
-│   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   └── zipp>=3.20
-│   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   ├── natsort>=7.0.1
 │   └── typing-extensions>=3.7.4.1
@@ -44,17 +44,17 @@ seed-intersphinx-mapping
 │   ├── apeye>=1.1.0
 │   │   ├── apeye-core>=1.0.0b2
 │   │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.20
-│   │   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   │   ├── natsort>=7.0.1
 │   │   │   │   └── typing-extensions>=3.7.4.1
 │   │   │   └── idna>=2.5
 │   │   ├── domdf-python-tools>=2.6.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -78,9 +78,9 @@ seed-intersphinx-mapping
 ├── shippinglabel>=0.15.0
 │   ├── dist-meta>=0.1.2
 │   │   ├── domdf-python-tools>=3.1.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
@@ -88,17 +88,17 @@ seed-intersphinx-mapping
 │   │   └── packaging>=20.9
 │   ├── dom-toml>=0.2.2
 │   │   ├── domdf-python-tools>=2.8.0
-│   │   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.20
-│   │   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   │   ├── natsort>=7.0.1
 │   │   │   └── typing-extensions>=3.7.4.1
 │   │   └── tomli>=1.2.3; python_version < "3.11"
 │   ├── domdf-python-tools>=3.1.0
-│   │   ├── importlib-metadata>=3.6.0; python_version < "3.9"
+│   │   ├── importlib-metadata<9.0.1,>=3.6.0; python_version < "3.9"
 │   │   │   └── zipp>=3.20
-│   │   ├── importlib-resources>=3.0.0; python_version < "3.9"
+│   │   ├── importlib-resources<=7.1.0,>=3.0.0; python_version < "3.9"
 │   │   │   └── zipp>=3.1.0; python_version < "3.10"
 │   │   ├── natsort>=7.0.1
 │   │   └── typing-extensions>=3.7.4.1
@@ -107,21 +107,20 @@ seed-intersphinx-mapping
 └── sphinx>=3.0.4
     ├── Jinja2>=3.1
     │   └── MarkupSafe>=2.0
-    ├── Pygments>=2.17
-    ├── alabaster>=0.7.14
-    ├── babel>=2.13
-    │   └── pytz>=2015.7; python_version < "3.9"
+    ├── Pygments>=2.19
+    ├── alabaster>=1.0
+    ├── babel>=2.18
     ├── colorama>=0.4.6; sys_platform == "win32"
-    ├── docutils<0.23,>=0.21
+    ├── docutils<0.24,>=0.21
     ├── imagesize>=1.3
-    ├── packaging>=23.0
-    ├── requests>=2.30.0
+    ├── packaging>=25.0
+    ├── requests>=2.32.5
     │   ├── certifi>=2023.5.7
     │   ├── charset_normalizer<4,>=2
     │   ├── idna<4,>=2.5
     │   └── urllib3<3,>=1.26
-    ├── roman-numerals>=1.0.0
-    ├── snowballstemmer>=2.2
+    ├── roman-numerals>=3.0
+    ├── snowballstemmer>=3.0.1
     ├── sphinxcontrib-applehelp>=1.0.7
     ├── sphinxcontrib-devhelp>=1.0.6
     ├── sphinxcontrib-htmlhelp>=2.0.6
